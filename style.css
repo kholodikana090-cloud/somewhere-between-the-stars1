@@ -287,3 +287,23 @@ body{font-family:"Patrick Hand",cursive;font-size:20px;overflow-x:hidden}
   0%, 100% { transform: translateX(-2%) translateY(0); }
   50% { transform: translateX(2%) translateY(-4px); }
 }
+.welcome-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.fullscreen-button {
+  font-size: 26px;
+  color: #d9e9fb;
+  background: rgba(16, 27, 44, 0.85);
+  border: 1px solid rgba(142, 185, 233, 0.55);
+  border-radius: 30px;
+  padding: 9px 22px;
+  cursor: pointer;
+}
+
+.fullscreen-button:hover {
+  background: rgba(24, 39, 62, 0.95);
+}

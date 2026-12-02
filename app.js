@@ -644,7 +644,7 @@
     render(pageIndex, true);
   }
 
-  $("beginButton").addEventListener("click", () => {
+$("beginButton").addEventListener("click", () => {
     $("welcome").classList.add("fade-out");
     setTimeout(() => {
       $("welcome").hidden = true;
@@ -653,6 +653,27 @@
       tracker("opened");
     }, 320);
   });
+
+  const fsBtn = $("fullscreenButton");
+  if (fsBtn) {
+    const reqFs =
+      document.documentElement.requestFullscreen ||
+      document.documentElement.webkitRequestFullscreen ||
+      document.documentElement.msRequestFullscreen;
+
+    if (!reqFs) {
+      fsBtn.hidden = true;
+    } else {
+      fsBtn.addEventListener("click", async () => {
+        try {
+          if (!document.fullscreenElement && !document.webkitFullscreenElement) {
+            await reqFs.call(document.documentElement);
+          }
+        } catch (_) {}
+        $("beginButton").click();
+      });
+    }
+  }
 
   $("prevButton").addEventListener("click", () => go(-1));
   $("nextButton").addEventListener("click", () => go(1));

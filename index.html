@@ -13,14 +13,17 @@
 <body>
   <div class="sky" aria-hidden="true"><div id="stars"></div><div class="moon"></div></div>
 
-  <section class="welcome" id="welcome">
+<section class="welcome" id="welcome">
     <div class="welcome-card">
       <img class="welcome-emblem" src="assets/flower-lisa-emblem.png" alt="Pressed floral bouquet and ribbons" onerror="this.style.display='none'">
       <p class="welcome-kicker hand">a little something for</p>
       <h1 class="hand">Lady Mhlauli</h1>
       <p class="welcome-copy hand">An unnecessarily elaborate way of asking you to read a few words.</p>
       <p class="welcome-note hand">Take your time with this. There's no need to rush.</p>
-      <button class="start-button hand" id="beginButton">Open the book <span>↗</span></button>
+      <div class="welcome-actions">
+        <button class="start-button hand" id="beginButton">Open the book <span>↗</span></button>
+        <button class="fullscreen-button hand" id="fullscreenButton" type="button">Full screen ⛶</button>
+      </div>
       <p class="welcome-foot hand">made with a little affection and questionable restraint</p>
     </div>
   </section>
