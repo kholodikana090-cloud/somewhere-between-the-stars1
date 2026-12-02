@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d19">
+  <title>Somewhere Between the Stars</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true"><div id="stars"></div><div class="moon"></div></div>
+
+  <section class="welcome" id="welcome">
+    <div class="welcome-card">
+      <img class="welcome-emblem" src="assets/flower-lisa-emblem.png" alt="Pressed floral bouquet and ribbons" onerror="this.style.display='none'">
+      <p class="welcome-kicker hand">a little something for</p>
+      <h1 class="hand">Lady Mhlauli</h1>
+      <p class="welcome-copy hand">An unnecessarily elaborate way of asking you to read a few words.</p>
+      <p class="welcome-note hand">Take your time with this. There's no need to rush.</p>
+      <button class="start-button hand" id="beginButton">Open the book <span>↗</span></button>
+      <p class="welcome-foot hand">made with a little affection and questionable restraint</p>
+    </div>
+  </section>
+
+  <main class="stage" id="stage" hidden>
+    <div class="book-topline hand"><span>✧</span> somewhere between the stars <span>✧</span></div>
+    <div class="book-shell" id="bookShell">
+      <div class="page" id="page">
+        <div class="page-paper">
+          <div class="page-number hand" id="pageNumber"></div>
+          <div class="page-content" id="pageContent"></div>
+          <div class="page-decor" id="pageDecor" aria-hidden="true"></div>
+          <div class="page-footer hand">turn gently <span>✿</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="book-controls">
+      <button class="nav-button hand" id="prevButton" disabled>← Previous</button>
+      <span class="progress hand" id="progress">1 / 1</span>
+      <button class="nav-button hand" id="nextButton">Next page →</button>
+    </div>
+    <p class="take-time hand">Take your time. There's no need to rush. ♡</p>
+  </main>
+
+  <section class="answer-screen" id="answerScreen" hidden>
+    <div class="answer-card">
+      <img class="welcome-emblem" src="assets/flower-lisa-emblem.png" alt="" onerror="this.style.display='none'">
+      <h1 class="hand" id="answerTitle">Yayyy, Lisa!</h1>
+      <p class="hand answer-copy" id="answerCopy">You've just made me a rather happy woman.</p>
+      <div id="datingClockWrap" hidden>
+        <p class="hand timer-caption">And look at us go...</p>
+        <div class="timer hand" id="datingTimer"></div>
+        <p class="hand timestamp" id="yesTimestamp"></p>
+      </div>
+      <p class="hand answer-postscript" id="answerPostscript">P.S. I still have those seashells. ♡</p>
+      <p class="hand no-final" id="noFinal" hidden>I'll respect that. I'm still glad I got to tell you. ♡</p>
+    </div>
+  </section>
+
+<!-- Stage 1 of No: moody & dramatic -->
+<section class="no-screen gloom-one" id="noScreenOne" hidden>
+  <div class="rain-layer" id="rainOne" aria-hidden="true"></div>
+  <div class="no-card">
+    <p class="no-mood-tag hand">...</p>
+    <h1 class="hand">Oh... well that's certainly a plot twist...</h1>
+    <p class="hand no-subcopy">I suppose I should sit with that for a second. Are you sure?</p>
+    <div class="no-actions">
+      <button class="no-btn reconsider-btn hand" id="backToBookButton">I'll reconsider</button>
+      <button class="no-btn sure-no-btn hand" id="confirmSureNoButton">Yes, I'm sure</button>
+    </div>
+  </div>
+</section>
+
+<!-- Stage 2 of No: even more depressing / flood screen -->
+<section class="no-screen gloom-flood" id="noScreenTwo" hidden>
+  <div class="rain-layer" id="rainTwo" aria-hidden="true"></div>
+  <div class="flood-water" aria-hidden="true">
+    <div class="wave"></div>
+  </div>
+  <div class="no-card flood-card">
+    <p class="no-mood-tag hand">...well then.</p>
+    <h1 class="hand">Right. Cue the flood.</h1>
+    <p class="hand no-subcopy">Everything is underwater now, emotionally and otherwise. Fair enough—I'll still be grateful I got to tell you how I felt.</p>
+    <button class="no-btn subtle-back hand" id="floodBackButton">Go back to the page</button>
+  </div>
+</section>
+
+  <div class="tracking-disclosure hand" id="trackingDisclosure" hidden>Little note: page visits and your answer are shared privately with KD.</div>
+  <div class="yes-celebration" id="yesCelebration" hidden aria-hidden="true"></div>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
